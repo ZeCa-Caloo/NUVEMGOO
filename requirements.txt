@@ -1,0 +1,16 @@
+streamlit
+Pillow
+pillow-heif         # abre HEIC/HEIF no Pillow
+tifffile             # multipage TIFF
+ffmpeg-python        # wrapper para ffmpeg
+python-magic-bin; sys_platform == 'win32'  # detecção MIME no Windows
+python-magic; sys_platform != 'win32'
+python-docx
+docx2pdf; sys_platform == 'win32'          # usa MS Word no Windows
+pypdf
+pillow-heif
+tifffile
+beautifulsoup4
+lxml
+html5lib
+reportlab
